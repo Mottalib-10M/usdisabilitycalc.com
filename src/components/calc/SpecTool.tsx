@@ -74,7 +74,7 @@ export default function SpecTool({ kind, arg, methodHref, idPrefix = 't' }: Prop
   return (
     <div className="rounded-xl border border-navy-200 bg-white p-4 sm:p-5">
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)]">
-        <form className="grid content-start grid-cols-1 gap-x-4 gap-y-3 sm:grid-cols-2" onSubmit={(e) => e.preventDefault()}>
+        <form className="grid content-start grid-cols-1 gap-x-4 gap-y-3 sm:grid-cols-2 lg:self-start lg:[@media(min-height:720px)]:sticky lg:[@media(min-height:720px)]:top-24" onSubmit={(e) => e.preventDefault()}>
           {spec.profiles && spec.profiles.length > 0 && (
             <div data-profils className="sm:col-span-2">
               <p className="mb-1 text-sm font-medium text-navy-700">Start from your case</p>
@@ -98,10 +98,11 @@ export default function SpecTool({ kind, arg, methodHref, idPrefix = 't' }: Prop
         </form>
         <ResultCard label={out.label} value={out.value} sub={out.sub} mention={<MentionExemple lang="en" touched={touched} texte={out.example} aide={out.exampleAide} />}>
           <Rows rows={out.rows} />
-          {out.note && <p className="mt-2 text-xs text-navy-600">{out.note}</p>}
           <ShareRow methodHref={methodHref} />
         </ResultCard>
       </div>
+      {/* Note du résultat sur toute la largeur (2026-11-29) : dans la colonne de 22rem, un long texte étroit à côté d'un vide. */}
+      {out.note && <p className="mt-3 text-sm text-navy-600">{out.note}</p>}
       {out.table && (
         <div className="mt-4 overflow-x-auto">
           <table className={`w-full text-sm ${attributsTableau('auto', out.table.headers.length).classe}`}>

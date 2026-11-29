@@ -33,6 +33,7 @@ const doors = [
 ];
 ---
 <PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={x.faqs} sources={sources} faqOuverte={0}>
+  <Fragment slot="bandeau">
   <header class="mb-3">
     <h1 class="font-serif text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1>
     <p class="mt-2 text-base font-medium text-navy-900 sm:text-lg">{x.answer}</p>
@@ -46,6 +47,7 @@ const doors = [
     </ul>
   </nav>
   <div id="calculator" data-outil data-chrome class="scroll-mt-20"><Tool kind="all" idPrefix="home" /></div>
+  </Fragment>
   <p class="mt-3 text-sm text-navy-600">2026 federal tax rules · plan data of the Bureau of Labor Statistics (BLS), March 2026 · <a href={route('method', lang)} class="underline">How the figures are built</a> · <a href={route('about', lang)} class="underline">Who publishes this</a></p>
   <section class="mt-6"><Body html={x.start(h)} path={path} /></section>
   <Clamp text={x.resume} lang={lang} id="clamp-home" class="my-6" />

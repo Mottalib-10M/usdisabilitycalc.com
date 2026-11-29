@@ -8,8 +8,8 @@ const path = route('contact', lang);
 const description = 'Write to US Disability Calc about an IRS limit, a plan figure or a tax rule that changed. E-mail only: no quote, no policy sold, nothing passed on to an insurer.';
 ---
 <PageLayout title="Contact US Disability Calc: report a limit or a rule that moved" description={description} lang={lang} noindex={true} jsonLd={[contactPageSchema({ name: 'Contact', description, path, lang })]} breadcrumbs={[{ label: 'Contact' }]} showAuthor={false}>
+  <header slot="bandeau" class="pb-6"><h1 class="font-serif text-[1.7rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">Contact</h1></header>
   <article class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>Contact</h1>
     <p>By e-mail: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. There is no form and no phone line, and nothing you write is passed on to an insurer, a broker or anyone else.</p>
     <h2>What helps us most</h2>
     <ul>

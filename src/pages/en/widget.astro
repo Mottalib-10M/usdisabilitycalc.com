@@ -7,7 +7,7 @@ const lang = 'en';
 const code = `<iframe src="${SITE_URL}/embed/disability-calculator/" title="Disability benefit after tax calculator" width="100%" height="1000" style="border:0;max-width:1100px" loading="lazy"></iframe>`;
 ---
 <PageLayout title="Embed the disability benefit calculator: after-tax pay" description="HR teams, unions and libraries can embed the disability benefit calculator, with the Social Security offset and federal tax by premium payer, in one iframe line. No cookie." lang={lang} noindex={true} jsonLd={[breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'Embed the calculator', path: route('widget', lang) }])]} breadcrumbs={[{ label: 'Embed the calculator' }]} showAuthor={false}>
-  <header class="mb-6">
+  <header slot="bandeau" class="pb-6">
     <h1 class="font-serif text-3xl font-bold text-navy-900 md:text-4xl">Embed the disability benefit calculator</h1>
     <p class="mt-3 text-lg text-navy-700">One line of code. When the tax figures are reread for a new year, the embedded calculator follows.</p>
   </header>

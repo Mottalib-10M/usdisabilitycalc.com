@@ -77,7 +77,7 @@ export default function MiniSimAutonome({ kind, lang = 'en', href, locale = 'en-
     <div data-chrome data-mini={kind} className="not-prose rechner-mini my-8 rounded-xl border bg-white p-4 shadow-sm sm:p-5" style={{ borderColor: C.border }}>
       <p className="text-base font-semibold" style={{ color: C.text }}>{title ?? spec.title}</p>
       <div className="mt-3 grid gap-5 sm:grid-cols-2">
-        <form className="space-y-3" onSubmit={(e) => e.preventDefault()}>
+        <form className="space-y-3 sm:self-start sm:[@media(min-height:600px)]:sticky sm:[@media(min-height:600px)]:top-24" onSubmit={(e) => e.preventDefault()}>
           {spec.inputs.filter((i) => !i.avance).map(champ)}
           {avances.length > 0 && (
             <details data-repli className="rounded-lg border px-3 py-2" style={{ borderColor: C.border }}>

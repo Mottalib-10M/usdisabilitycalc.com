@@ -22,8 +22,8 @@ const provRows = [
 ];
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[webPageSchema({ name: 'How the figures are built', description, path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'How the figures are built', path }])]} breadcrumbs={[{ label: 'How the figures are built' }]}>
+  <header slot="bandeau" class="pb-6"><h1 class="font-serif text-[1.7rem] font-bold max-sm:leading-tight sm:text-3xl md:text-4xl">How the disability benefit figures are built</h1></header>
   <article class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>How the disability benefit figures are built</h1>
     <p><strong>Every calculator applies the disability benefit formula of your plan to the figures you enter, subtracts the offsets the plan lists, then applies the 2026 federal tax rules the IRS publishes, with the share of the benefit that is taxable set by who paid the premium. Every rule is stored with the document it was read in, on {K.day(K.RETRIEVED)}.</strong></p>
     <p>{VALUE}</p>
     <h2>1. The disability benefit formula</h2>

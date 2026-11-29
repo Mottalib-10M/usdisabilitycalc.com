@@ -14,6 +14,7 @@ const { title, description, lang, canonical, ogImage, noindex = false, jsonLd = 
 const ui = t(lang);
 ---
 <BaseLayout title={title} description={description} lang={lang} canonical={canonical} ogImage={ogImage} noindex={noindex} jsonLd={jsonLd} breadcrumbs={breadcrumbs}>
+  <slot name="bandeau" slot="bandeau" />
   {/* Date en haut seulement sur une page de lecture (GuideLayout, dateEnHaut) : sur un
        simulateur ou un accueil elle repoussait le titre sans rien apprendre ; elle reste en
        bas de page et dans dateModified (RECETTE §8.4). À droite, sur la ligne fine du fil
