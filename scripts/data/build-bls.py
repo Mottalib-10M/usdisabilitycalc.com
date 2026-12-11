@@ -84,6 +84,12 @@ def fetch():
             sys.exit(f'BLS API: {d}')
         for s in d['Results']['series']:
             series[s['seriesID']] = s['data']
+        # A batch can come back short with no error (2026-11-07: 41 series silently missing, the site then said
+        # "not published" for figures the BLS publishes). Each id must return data or "Series does not exist".
+        msgs = ' '.join(d.get('message', []))
+        lost = [i for i in ids[k:k + 25] if not series.get(i) and f'Series does not exist for Series {i}' not in msgs]
+        if lost:
+            sys.exit(f'BLS API: no value and no "does not exist" for {lost}; messages: {msgs}')
         time.sleep(1)
     day = time.strftime('%Y-%m-%d')
     json.dump({'retrieved_at': day, 'source': 'https://api.bls.gov/publicAPI/v2/timeseries/data/', 'series': series},
@@ -91,9 +97,14 @@ def fetch():
 
 
 def build():
-    raw_file = sorted(glob.glob(os.path.join(RAW, 'bls-api-*.json')))[-1]
-    raw = json.load(open(raw_file))
-    S = raw['series']
+    # Raw files in date order, a later file filling the series an earlier one lacked. bls-timeseries-<date>.json:
+    # series read one by one on data.bls.gov/timeseries/<id> (2026-12-11, API daily limit reached).
+    raw_files = sorted(glob.glob(os.path.join(RAW, 'bls-*.json')), key=lambda f: f[-15:])
+    S, raw = {}, {}
+    for f in raw_files:
+        raw = json.load(open(f))
+        S.update({k: v for k, v in raw['series'].items() if v})
+    raw_file = raw_files[-1]
 
     def val(i):
         """2026 annual value (March 2026 reference period), else None. Never a 2025 value passed off as 2026."""

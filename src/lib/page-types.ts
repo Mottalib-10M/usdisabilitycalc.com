@@ -35,6 +35,10 @@ export interface PageDef {
   /** 150 to 160 characters, year included. */
   description: string;
   h1: string; intro: string;
+  /** First published, when later than the site launch (SITE_PUBLISHED). */
+  published?: string;
+  /** Footer line replacing ui.estimate, when the page's calculator is not on the 2026 rules only. */
+  estimate?: string;
   /** Link right under the intro to a case lower on the page (testers 2026-11-09: the 61 case came 7 screens down). */
   jump?: { href: string; label: string };
   /** ONE paragraph of 120 words or more: the direct answer with the figures (RECETTE §21). */

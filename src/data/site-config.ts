@@ -10,7 +10,10 @@ export const CURRENCY = 'USD';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026';
-export const LAST_UPDATED = '2026-11-07';
+// Date du dernier commit qui touche src/ (scripts/date-maj.mjs, lancé par prebuild ; MASTERFACTORY IV.8.2).
+export { date as LAST_UPDATED } from './date-maj.json';
+/** Première mise en ligne (commit 94ff7e6) : datePublished des pages, sauf celles ajoutées après (`published`). */
+export const SITE_PUBLISHED = '2026-11-09';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"en": "Independent publisher of disability and long-term care insurance calculators built on IRS rules and Bureau of Labor Statistics plan data"};
 export const AUTHOR_DESC: Record<string, string> = {"en": "Radif Partners works out what a disability or long-term care policy actually leaves in your account: the benefit formula and monthly cap written in the contract, the Social Security offset, federal income tax according to who paid the premium, payroll tax in the first six months, and the 2026 IRS limits on deducting care premiums. Plan benchmarks come from the Bureau of Labor Statistics survey of March 2026. We are not an insurer or a broker, sell no policy and ask for no contact details."};

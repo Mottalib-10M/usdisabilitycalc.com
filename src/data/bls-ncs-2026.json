@@ -2,9 +2,9 @@
  "survey": "National Compensation Survey, Employee Benefits in the United States, March 2026",
  "reference": "March 2026",
  "published": "2026-09-25",
- "retrieved_at": "2026-11-07",
+ "retrieved_at": "2026-12-11",
  "source_api": "BLS Public Data API v2 (POST to api.bls.gov/publicAPI/v2/timeseries/data/), documented at https://www.bls.gov/developers/",
- "raw_file": "data-raw/bls-api-2026-11-07.json",
+ "raw_file": "data-raw/bls-timeseries-2026-12-11.json",
  "note": "Percent of workers with access to the plan; long-term care at plan and occupation level. Private industry for industries, sizes, regions, union, hours and wages.",
  "groups": [
   {
@@ -33,49 +33,49 @@
    "label": "Construction",
    "std": 32.0,
    "ltd": 21.0,
-   "ltc": null
+   "ltc": 4.0
   },
   {
    "kind": "industry",
    "label": "Manufacturing",
    "std": 59.0,
    "ltd": 49.0,
-   "ltc": null
+   "ltc": 16.0
   },
   {
    "kind": "industry",
    "label": "Retail trade",
    "std": 36.0,
    "ltd": 15.0,
-   "ltc": null
+   "ltc": 6.0
   },
   {
    "kind": "industry",
    "label": "Transportation and warehousing",
    "std": 50.0,
    "ltd": 35.0,
-   "ltc": null
+   "ltc": 24.0
   },
   {
    "kind": "industry",
    "label": "Information",
    "std": 82.0,
    "ltd": 81.0,
-   "ltc": null
+   "ltc": 52.0
   },
   {
    "kind": "industry",
    "label": "Banking and credit",
    "std": 75.0,
    "ltd": 90.0,
-   "ltc": null
+   "ltc": 53.0
   },
   {
    "kind": "industry",
    "label": "Insurance carriers",
    "std": 83.0,
    "ltd": 69.0,
-   "ltc": null
+   "ltc": 45.0
   },
   {
    "kind": "industry",
@@ -89,42 +89,42 @@
    "label": "Professional, scientific and technical services",
    "std": 55.0,
    "ltd": 57.0,
-   "ltc": null
+   "ltc": 18.0
   },
   {
    "kind": "industry",
    "label": "Administrative and support services",
    "std": 34.0,
    "ltd": 25.0,
-   "ltc": null
+   "ltc": 5.0
   },
   {
    "kind": "industry",
    "label": "Educational services",
    "std": 39.0,
    "ltd": 53.0,
-   "ltc": null
+   "ltc": 27.0
   },
   {
    "kind": "industry",
    "label": "Health care and social assistance",
    "std": 43.0,
    "ltd": 44.0,
-   "ltc": null
+   "ltc": 15.0
   },
   {
    "kind": "industry",
    "label": "Hospitals",
    "std": 62.0,
    "ltd": 67.0,
-   "ltc": null
+   "ltc": 32.0
   },
   {
    "kind": "industry",
    "label": "Accommodation and food services",
    "std": 22.0,
    "ltd": 7.0,
-   "ltc": null
+   "ltc": 7.0
   },
   {
    "kind": "industry",
@@ -138,21 +138,21 @@
    "label": "Fewer than 50 workers",
    "std": 30.0,
    "ltd": 22.0,
-   "ltc": null
+   "ltc": 7.0
   },
   {
    "kind": "size",
    "label": "50 to 99 workers",
    "std": 37.0,
    "ltd": 30.0,
-   "ltc": null
+   "ltc": 12.0
   },
   {
    "kind": "size",
    "label": "100 to 499 workers",
    "std": 52.0,
    "ltd": 42.0,
-   "ltc": null
+   "ltc": 15.0
   },
   {
    "kind": "size",
@@ -166,63 +166,63 @@
    "label": "New England",
    "std": 46.0,
    "ltd": 47.0,
-   "ltc": null
+   "ltc": 16.0
   },
   {
    "kind": "region",
    "label": "Middle Atlantic",
    "std": 81.0,
    "ltd": 41.0,
-   "ltc": null
+   "ltc": 15.0
   },
   {
    "kind": "region",
    "label": "South Atlantic",
    "std": 39.0,
    "ltd": 34.0,
-   "ltc": null
+   "ltc": 17.0
   },
   {
    "kind": "region",
    "label": "East South Central",
    "std": 37.0,
    "ltd": 30.0,
-   "ltc": null
+   "ltc": 16.0
   },
   {
    "kind": "region",
    "label": "West South Central",
    "std": 37.0,
    "ltd": 34.0,
-   "ltc": null
+   "ltc": 16.0
   },
   {
    "kind": "region",
    "label": "East North Central",
    "std": 42.0,
    "ltd": 39.0,
-   "ltc": null
+   "ltc": 14.0
   },
   {
    "kind": "region",
    "label": "West North Central",
    "std": 41.0,
    "ltd": 42.0,
-   "ltc": null
+   "ltc": 16.0
   },
   {
    "kind": "region",
    "label": "Mountain",
    "std": 35.0,
    "ltd": 30.0,
-   "ltc": null
+   "ltc": 11.0
   },
   {
    "kind": "region",
    "label": "Pacific",
    "std": 34.0,
    "ltd": 39.0,
-   "ltc": null
+   "ltc": 13.0
   },
   {
    "kind": "union",
@@ -323,25 +323,25 @@
    "std_employee_pays": 7.0,
    "std_fixed_pct_share": 87.0,
    "std_median_pct": 60.0,
-   "std_max_weekly_p10": null,
-   "std_max_weekly_p25": null,
+   "std_max_weekly_p10": 170.0,
+   "std_max_weekly_p25": 200.0,
    "std_max_weekly_p50": 690.0,
-   "std_max_weekly_p75": null,
-   "std_max_weekly_p90": null,
-   "std_weeks_p10": null,
-   "std_weeks_p25": null,
+   "std_max_weekly_p75": 1000.0,
+   "std_max_weekly_p90": 1750.0,
+   "std_weeks_p10": 12.0,
+   "std_weeks_p25": 21.0,
    "std_weeks_p50": 26.0,
-   "std_weeks_p75": null,
-   "std_weeks_p90": null,
+   "std_weeks_p75": 26.0,
+   "std_weeks_p90": 52.0,
    "ltd_employee_pays_none": 83.0,
    "ltd_employee_pays": 17.0,
    "ltd_fixed_pct_share": 97.0,
    "ltd_median_pct": 60.0,
-   "ltd_max_monthly_p10": null,
-   "ltd_max_monthly_p25": null,
+   "ltd_max_monthly_p10": 2500.0,
+   "ltd_max_monthly_p25": 4000.0,
    "ltd_max_monthly_p50": 5000.0,
-   "ltd_max_monthly_p75": null,
-   "ltd_max_monthly_p90": null
+   "ltd_max_monthly_p75": 8400.0,
+   "ltd_max_monthly_p90": 12000.0
   }
  }
 }

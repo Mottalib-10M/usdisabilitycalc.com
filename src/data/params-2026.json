@@ -21,6 +21,7 @@
     "medicalExpenseFloor": 0.075
   },
   "federal2027": {
+    "retrieved_at": "2026-11-23",
     "_doc": "Rev. Proc. 2026-35 §3.01 (barèmes) et §3.15 (déduction standard), années commençant en 2027, PDF irs.gov lu par curl le 2026-11-23. Base sociale 2027 : SSA, Federal Register 91 FR 67380 du 26 octobre 2026. Les autres valeurs de « federal » (taux, seuils de la part imposable des prestations, plancher médical) ne sont pas indexées et restent celles de 2026.",
     "standardDeduction": { "single": 16600, "mfj": 33200, "hoh": 24925 },
     "brackets": {
