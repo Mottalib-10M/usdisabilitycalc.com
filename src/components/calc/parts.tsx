@@ -1,4 +1,5 @@
 /** Shared pieces of the calculators: result card, breakdown rows, toggles, share link. */
+import { lienPartage } from '../../lib/url-state';
 import { useState, type ReactNode } from 'react';
 
 /** `mention`: shown above the result, e.g. "Example, not your result yet" while no field is changed (MentionExemple). */
@@ -43,7 +44,7 @@ export function Choice<T extends string>({ id, label, value, options, onChange }
 
 export function ShareRow({ methodHref, note }: { methodHref?: string; note?: string }) {
   const [copied, setCopied] = useState(false);
-  const copy = () => { try { navigator.clipboard?.writeText(window.location.href); setCopied(true); setTimeout(() => setCopied(false), 1500); } catch { /* no clipboard */ } };
+  const copy = () => { try { navigator.clipboard?.writeText(lienPartage()); setCopied(true); setTimeout(() => setCopied(false), 1500); } catch { /* no clipboard */ } };
   return (
     <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-navy-600">
       <button type="button" onClick={copy} className="underline hover:text-navy-900">{copied ? 'Link copied' : 'Copy share link'}</button>
